@@ -2,9 +2,29 @@
 
 # Purpose
 
-This example demonstrates how to use the SHT40AD1B part driver with STM32CubeMX2.
+This example demonstrates how to use the SHT40AD1B part driver with STM32CubeMX2 on I2C bus.
 
 # Update history
+
+<label for="collapse-v-1-0-1" aria-hidden="true">**1.0.1 / 03-November-2026**</label>
+<div>
+
+
+## Main changes
+
+### Patch release
+
+Use the version 1.1.0 of the part pack.
+
+## Known limitations
+
+No limitation raised for this example.
+
+## Dependencies
+
+Configuration and code generation features require STM32CubeMX2 >= 1.2.0.
+
+</div>
 
 <label for="collapse-v-1-0-0" aria-hidden="true">**1.0.0 / 17-April-2026**</label>
 <div>

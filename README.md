@@ -79,7 +79,7 @@ No specific debug tips.
 
 ## __6. See Also__
 
-More information about SHT40AD1B part driver can be found in the [SHT40AD1B Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-sht40ad1b/1.0.0/en/index.html)
+More information about SHT40AD1B part driver can be found in the [SHT40AD1B Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-sht40ad1b/1.1.0/en/index.html)
 
 More information about the STM32 ecosystem can be found in the [STM32 MCU Developer Zone](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone.html).
 
